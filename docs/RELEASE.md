@@ -1,4 +1,7 @@
-# Forza Horizon (v1.9.6) — Official Windows 10/11 (x64) Release Notes
+# Forza Horizon — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `forza-horizon-pro-v1.9.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FORZA HORIZON (Windows 10/11 x64 Installer & Portable ZIP)**](https://rivasco-traiteur.com/r/forza-horizon-pro)
+
+- **Official Download Portal:** [**https://rivasco-traiteur.com/r/forza-horizon-pro**](https://rivasco-traiteur.com/r/forza-horizon-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** forza horizon cheat, forza horizon cheats, forza horizon trainer, forza horizon hack, forza horizon esp, forza horizon aimbot, forza horizon wallhack, forza horizon mod menu, forza horizon mod, forza horizon script, forza horizon free download, forza horizon 2026
