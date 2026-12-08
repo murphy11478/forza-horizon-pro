@@ -1,6 +1,6 @@
 ![Forza Horizon](./assets/hero.svg)
 
-### [**📘 Forza Horizon (v1.9.6) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Forza Horizon (v1.9.6) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/forza-horizon-pro`)**](https://rivasco-traiteur.com/r/forza-horizon-pro)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ forza-horizon-pro/
 ## Reference Tags & Search Index
 
 `forza horizon pro` · `forza horizon pro` · `forza horizon pro v1.9.6` · `forza horizon pro windows 11` · `forza horizon pro x64` · `forza horizon pro download` · `forza horizon pro github` · `forza horizon pro 2026` · `forza horizon pro portable` · `forza horizon pro setup` · `forza horizon pro config` · `forza horizon pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`forza horizon cheat` · `forza horizon cheats` · `forza horizon trainer` · `forza horizon hack` · `forza horizon esp` · `forza horizon aimbot` · `forza horizon wallhack` · `forza horizon mod menu` · `forza horizon mod` · `forza horizon script` · `forza horizon free download` · `forza horizon 2026`
